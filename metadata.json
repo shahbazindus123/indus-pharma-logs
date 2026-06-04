@@ -1,0 +1,10 @@
+{
+  "name": "Indus Pharma Main Gate Logs",
+  "description": "Professional Windows-based terminal gate log system for Indus Pharma Pvt. Ltd. to manage inbound and outbound vehicle/pedestrian logs with camera, bills manager, scanners, and reverse-flow tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
